@@ -21,7 +21,7 @@ int prec(char op)
     switch (op)
     {
     case '+': case '-': return 1;
-    case '*': case '/': return 2;
+    case '*': case '/': return 2;//定义*/优先级高于+-
     default: return 0;
     }
 }
