@@ -57,5 +57,14 @@
     <ClCompile Include="queue.c">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="linkqueue.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Bst.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BstNode.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>

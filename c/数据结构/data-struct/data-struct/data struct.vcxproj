@@ -139,6 +139,8 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="Bst.c" />
+    <ClCompile Include="BstNode.c" />
     <ClCompile Include="cpreversedemo2.c" />
     <ClCompile Include="delete.c" />
     <ClCompile Include="diedia.c" />
@@ -146,6 +148,7 @@
     <ClCompile Include="insert.c" />
     <ClCompile Include="insert2.c" />
     <ClCompile Include="linked list.c" />
+    <ClCompile Include="linkqueue.c" />
     <ClCompile Include="postfix evaluation.c" />
     <ClCompile Include="queue.c" />
     <ClCompile Include="reserve.c" />
