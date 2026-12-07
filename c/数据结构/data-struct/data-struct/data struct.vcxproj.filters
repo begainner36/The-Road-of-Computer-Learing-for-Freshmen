@@ -66,5 +66,11 @@
     <ClCompile Include="BstNode.c">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="BstMinMax.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BstHeight.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>

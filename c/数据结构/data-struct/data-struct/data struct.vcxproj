@@ -140,6 +140,8 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="Bst.c" />
+    <ClCompile Include="BstHeight.c" />
+    <ClCompile Include="BstMinMax.c" />
     <ClCompile Include="BstNode.c" />
     <ClCompile Include="cpreversedemo2.c" />
     <ClCompile Include="delete.c" />
