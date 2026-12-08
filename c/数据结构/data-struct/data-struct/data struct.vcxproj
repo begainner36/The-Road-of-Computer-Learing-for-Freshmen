@@ -152,6 +152,7 @@
     <ClCompile Include="linked list.c" />
     <ClCompile Include="linkqueue.c" />
     <ClCompile Include="postfix evaluation.c" />
+    <ClCompile Include="printBst.c" />
     <ClCompile Include="queue.c" />
     <ClCompile Include="reserve.c" />
     <ClCompile Include="reverse.c" />
