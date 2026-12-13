@@ -149,6 +149,7 @@
     <ClCompile Include="indix-postfix.c" />
     <ClCompile Include="insert.c" />
     <ClCompile Include="insert2.c" />
+    <ClCompile Include="levelBst.c" />
     <ClCompile Include="linked list.c" />
     <ClCompile Include="linkqueue.c" />
     <ClCompile Include="postfix evaluation.c" />

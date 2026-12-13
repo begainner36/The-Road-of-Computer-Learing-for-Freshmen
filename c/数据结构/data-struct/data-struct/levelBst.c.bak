@@ -1,0 +1,82 @@
+#include<stdio.h>
+#include<stdlib.h>
+#include<time.h>
+#define MAX 1024
+struct bstnode {
+	int data;
+	struct bstnode* left;
+	struct bstnode* right;
+};
+struct bstnode* root = NULL;
+struct bstnode* arr[MAX];
+struct bstnode* creatnode(int data)
+{
+	struct bstnode* temp = (struct bstnode*)malloc(sizeof(struct bstnode));
+	temp->data = data;
+	temp->left = NULL;
+	temp->right = NULL;
+	return temp;
+}
+struct bstnode* insert(struct bstnode* root, int x)
+{
+	if (root == NULL)
+		root = creatnode(x);
+	else if (x <= root->data)
+		root->left = insert(root->left, x);
+	else
+		root->right = insert(root->right, x);
+	return root;
+}
+int front = -1;int rear = -1;
+int is_empty()
+{
+	return front == rear;
+}
+void enqueue(struct bstnode* root)
+{
+	if (root == NULL)
+		return;
+	if (is_empty())
+	{
+		front = rear = 0;
+		arr[0] = root;
+	}
+	else
+	{
+		arr[++rear] = root;
+	}
+}
+struct bstnode* dequeue()
+{
+
+	if (is_empty()) return NULL;
+	return arr[front++];
+}
+void levelbst(struct bstnode* root)
+{
+	if (root == NULL)
+		return;
+	enqueue(root);
+	while (!is_empty())
+	{
+		struct bstnode* cur = dequeue();
+		printf("%d ", arr[front]->data);
+		enqueue(cur->left);
+		enqueue(cur->right);
+
+	}
+}
+int main()
+{
+	root = insert(root, 9);
+	root = insert(root, 6);
+	root = insert(root, 7);
+	root = insert(root, 19);
+	root = insert(root, 22);
+	root = insert(root, 13);
+	root = insert(root, 4);
+	root = insert(root, 8);
+	root = insert(root, 12);
+	root = insert(root, 21);
+	levelbst(root);
+}
