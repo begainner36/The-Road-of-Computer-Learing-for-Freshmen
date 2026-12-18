@@ -149,10 +149,12 @@
     <ClCompile Include="indix-postfix.c" />
     <ClCompile Include="insert.c" />
     <ClCompile Include="insert2.c" />
+    <ClCompile Include="IsBinarySearchTree.c" />
     <ClCompile Include="levelBst.c" />
     <ClCompile Include="linked list.c" />
     <ClCompile Include="linkqueue.c" />
     <ClCompile Include="postfix evaluation.c" />
+    <ClCompile Include="Preorder,Inorder,Postorder.c" />
     <ClCompile Include="printBst.c" />
     <ClCompile Include="queue.c" />
     <ClCompile Include="reserve.c" />
